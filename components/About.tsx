@@ -7,7 +7,7 @@ const About = () => {
   return (
     <section
         id="about"
-        className="w-full bg-neutral-800 py-20 px-6 "
+        className="w-full bg-neutral-800 py-20 px-6"
         >
         <div className="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-12">
             {/* Gambar profil */}
