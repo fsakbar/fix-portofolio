@@ -34,7 +34,8 @@ const Contact = () => {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-2 gap-12 items-start">
+          <div className="grid grid-cols-1 sm:grid-cols-1 lg:grid-cols-1 gap-12 mx-auto "> 
+            {/* Bagian Atas Costum */}
             {/* Contact Form */}
             <div className="bg-white/10 backdrop-blur-lg rounded-3xl p-8 border border-white/20 hover:bg-white/15 transition-all duration-500 group shadow-2xl hover:shadow-blue-500/20">
               <h2 className="text-3xl font-bold text-white mb-6 group-hover:text-blue-300 transition-colors">
